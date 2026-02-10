@@ -1,0 +1,20 @@
+TASK-05: Hex and Binary Marker Conversion
+
+Goal:
+Implement the functionality for converting hexadecimal and binary markers into decimal values, as described in the PRD.
+
+Inputs:
+- Tokenized text with (hex) and (bin) markers
+
+Outputs:
+- Tokenized text with decimal values replacing the corresponding words
+
+Acceptance Criteria:
+- Only the word immediately before the (hex) or (bin) marker is converted.
+- The (hex) or (bin) marker is removed after processing.
+
+Tests:
+1)
+Input: "AA (hex) and 1010 (bin)"
+Expected Output: "170 and 10"
+Rule: Hexadecimal to decimal and binary to decimal.

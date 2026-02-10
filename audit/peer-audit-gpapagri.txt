@@ -1,0 +1,19 @@
+Auditor: <Giannis Paragrigorakis>
+
+Scoring Rubric (0–2 each, total /10)
+Problem & rules clarity                  -> 2
+Architecture rationale (Pipeline vs FSM) -> 2
+Test coverage & originality              -> 2
+Reproducibility & organization           -> 2
+Task decomposition clarity & testability -> 2
+
+Outcome: <Accept|Reject>
+Final score -> <10/10>
+
+Top 2 strengths
+- Well documented non-goals
+- Well made diagram showing the workflow of the program
+
+Top 2 improvements
+- Could add a test that could  check for a potential error(i.e less words preceeding a (up, 3))
+- Better analysis on architecture rationale

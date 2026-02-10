@@ -1,0 +1,32 @@
+TASK-06: Case Transformations (up, low, cap)
+
+Goal:
+Implement the case transformations described in the PRD for (up), (low), and (cap), 
+including handling cases where there is an additional number (e.g., (up, 2)).
+
+Inputs:
+- Tokenized text with (up), (low), or (cap) markers
+
+Outputs:
+- Tokenized text with the transformations applied and markers removed
+
+Acceptance Criteria:
+- The transformations apply to the correct number of words based on the marker.
+- The marker is removed after processing.
+- If the marker is higher than the number of words before the marker, change the marker to the maximum number of words that it can apply the transformation.
+
+Tests:
+1)
+Input: "hello (up) world"
+Expected Output: "HELLO world"
+Rule: Apply the (up) transformation to the previous word.
+
+2)
+Input: "HEllo woRLd (low, 2)"
+Expected Output: "hello world"
+Rule: Apply the (low) transformation to the previous two words.
+
+3)
+Input: "hello world (cap, 3)"
+Expected Output: "Hello World"
+Rule: Change the 3 marker into 2 and apply the (cap) transformation to the previous two words.

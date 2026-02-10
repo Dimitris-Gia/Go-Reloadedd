@@ -1,0 +1,244 @@
+### Golden Tests - Comprehensive Test Suite
+
+These tests cover all transformation rules and edge cases for project auditing.
+
+---
+
+## REQUIREMENT EXAMPLES (from PRD)
+
+- Test 1 (Main Example): 
+    it (cap) was the best of times, it was the worst of times (up) , it was the age of wisdom, it was the age of foolishness (cap, 6) , it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of darkness, it was the spring of hope, IT WAS THE (low, 3) winter of despair.
+- Expected Result:
+    It was the best of times, it was the worst of TIMES, it was the age of wisdom, It Was The Age Of Foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of darkness, it was the spring of hope, it was the winter of despair.
+
+- Test 2 (Hex Conversion):
+    Simply add 42 (hex) and 10 (bin) and you will see the result is 68.
+- Expected Result:
+    Simply add 66 and 2 and you will see the result is 68.
+
+- Test 3 (Article Correction):
+    There is no greater agony than bearing a untold story inside you.
+- Expected Result:
+    There is no greater agony than bearing an untold story inside you.
+
+- Test 4 (Punctuation Groups):
+    Punctuation tests are ... kinda boring ,what do you think ?
+- Expected Result:
+    Punctuation tests are... kinda boring, what do you think?
+
+---
+
+## CASE MODIFIERS TESTS
+
+- Test 5 (Simple up):
+    go (up)
+- Expected Result:
+    GO
+
+- Test 6 (Simple low - single word):
+    SHOUTING (low)
+- Expected Result:
+    shouting
+
+- Test 7 (Simple cap):
+    Welcome to the Brooklyn bridge (cap)
+- Expected Result:
+    Welcome to the Brooklyn Bridge
+
+- Test 8 (up with count):
+    This is so exciting (up, 2)
+- Expected Result:
+    This is SO EXCITING
+
+- Test 9 (low with count - multiple words):
+    I SHOULD STOP SHOUTING (low, 3)
+- Expected Result:
+    I should stop shouting
+
+- Test 10 (cap with count):
+    Welcome to the Brooklyn bridge (cap, 2)
+- Expected Result:
+    Welcome to the Brooklyn Bridge
+
+- Test 11 (Multiple modifiers):
+    hello (up) world (low) there (cap)
+- Expected Result:
+    HELLO world There
+
+---
+
+## HEXADECIMAL CONVERSION TESTS
+
+- Test 12 (Simple hex):
+    Add 1E (hex) yes
+- Expected Result:
+    Add 30 yes
+
+- Test 13 (Large hex):
+    FFFFFF (hex) is big
+- Expected Result:
+    16777215 is big
+
+- Test 14 (Zero hex):
+    We have 0 (hex) items
+- Expected Result:
+    We have 0 items
+
+---
+
+## BINARY CONVERSION TESTS
+
+- Test 15 (Simple bin):
+    It has been 10 (bin) years
+- Expected Result:
+    It has been 2 years
+
+- Test 16 (Larger bin):
+    Count to 1111 (bin) quickly
+- Expected Result:
+    Count to 15 quickly
+
+- Test 17 (Zero bin):
+    We start at 0 (bin)
+- Expected Result:
+    We start at 0
+
+---
+
+## PUNCTUATION TESTS
+
+- Test 18 (Single punctuation):
+    I was sitting over there ,and then BAMM !!
+- Expected Result:
+    I was sitting over there, and then BAMM!!
+
+- Test 19 (Mixed punctuation):
+    Really ? Yes ! Absolutely .
+- Expected Result:
+    Really? Yes! Absolutely.
+
+- Test 20 (Punctuation at boundaries):
+    Start! Middle, End.
+- Expected Result:
+    Start! Middle, End.
+
+- Test 21 (Multiple punctuation marks):
+    What ?! Really ... yes !
+- Expected Result:
+    What?! Really... yes!
+
+- Test 22 (Colon and semicolon):
+    Listen : this is important ; understand ?
+- Expected Result:
+    Listen: this is important; understand?
+
+---
+
+## QUOTE TESTS
+
+- Test 23 (Simple quotes):
+    He said : ' hello world '
+- Expected Result:
+    He said: 'hello world'
+
+- Test 24 (Quotes with multiple words):
+    As Elton John said: ' I am the most well-known homosexual in the world '
+- Expected Result:
+    As Elton John said: 'I am the most well-known homosexual in the world'
+
+- Test 25 (Single word in quotes):
+    This is ' awesome '
+- Expected Result:
+    This is 'awesome'
+
+- Test 26 (Multiple quote pairs):
+    He said ' hello ' and ' goodbye '
+- Expected Result:
+    He said 'hello' and 'goodbye'
+
+- Test 27 (Quotes at start):
+    ' Hello ' world
+- Expected Result:
+    'Hello' world
+
+---
+
+## ARTICLE TESTS
+
+- Test 28 (a before consonant):
+    This is a book
+- Expected Result:
+    This is a book
+
+- Test 29 (A before vowel - uppercase A):
+    There it was. A amazing rock
+- Expected Result:
+    There it was. An amazing rock
+
+- Test 30 (a before h - lowercase):
+    I need an house
+- Expected Result:
+    I need an house
+
+- Test 31 (Already correct):
+    This is an apple
+- Expected Result:
+    This is an apple
+
+- Test 32 (Multiple articles with uppercase A):
+    We have A apple and A orange
+- Expected Result:
+    We have An apple and An orange
+
+---
+
+## INTEGRATION TESTS (Combined Rules)
+
+- Test 33 (hex + punctuation):
+    Add 1E (hex) ,please
+- Expected Result:
+    Add 30, please
+
+- Test 34 (case + punctuation):
+    go (up) !
+- Expected Result:
+    GO!
+
+- Test 35 (quotes + punctuation):
+    He said : ' go away ' !
+- Expected Result:
+    He said: 'go away'!
+
+- Test 36 (hex + article):
+    Add 1E (hex) apple
+- Expected Result:
+    Add 30 apple
+
+- Test 37 (All transformations):
+    Read the 1E (hex) pages , the article is ' a great story ' (cap, 2) !
+- Expected Result:
+    Read the 30 pages, the article is 'a great story' Great Story!
+
+---
+
+## EDGE CASES
+
+- Test 38 (Empty spaces):
+    hello   world
+- Expected Result:
+    hello world
+
+- Test 39 (Marker at start - should not crash):
+    (up) hello world
+- Expected Result:
+    (up) hello world
+
+- Test 40 (No transformations):
+    This is just plain text.
+- Expected Result:
+    This is just plain text.
+
+- Test 41 (Big marker handling):
+    hello world (cap, 3).
+- Expected Result:
+    Hello World.

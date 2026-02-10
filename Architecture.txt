@@ -1,0 +1,17 @@
+## 7. Implementation Approach (High Level)
+
+Pick one:
+- Pipeline
+- Finite State Machine (FSM)
+
+I pick Pipeline
+
+### Decision Summary
+
+- We choose: Pipeline
+
+- Because: It is much easier to implement, test and debug and 
+  if there is something i need to change later i can do it without the need to re-write the whole project.
+
+- Tradeoffs we accept: more memory, multiple logical passes, however, 
+  because this project is just with text and in go, the excecution time will be identical.

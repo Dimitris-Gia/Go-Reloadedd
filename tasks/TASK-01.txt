@@ -1,0 +1,34 @@
+TASK-01: Define contracts + repo deliverables
+
+Goal:
+Define the structure and the expected deliverables of the repository. 
+This includes outlining the project rules (PRD), expected input/output files, the format for golden tests, and the overall organization of the repository. 
+
+Inputs:
+- Understanding of the PRD (provided in the project description)
+- Understanding of the task decomposition requirements
+
+Outputs:
+- Defined repository structure with clear organization
+- A well-structured README or documentation for the repo layout
+- PRD file clearly referenced
+- Golden tests organized and accessible
+- Clear task decomposition files under the `tasks/` directory
+
+Acceptance Criteria:
+- The repository has a clear folder structure (e.g., tasks/, golden-tests, architecture, code/)
+- The PRD is included and clearly referenced in the repo
+- Task decomposition files are placed in the `tasks/` folder and follow a consistent format
+- Golden tests are properly written and stored in a clear, accessible location
+- The repo structure and organization are such that a new contributor or auditor can easily navigate and understand the project
+- Anyone can open the repo and find PRD, golden tests, and architecture rationale in under 60 seconds.
+
+Test:
+
+Input: The repository is checked for structure and organization.
+Expected Output: 
+- The `tasks/` folder contains a set of task files (TASK-01.txt, TASK-02.txt, etc.)
+- A `README.md` file is present
+- The PRD file is included in the root directory
+- Golden tests are stored in folder
+

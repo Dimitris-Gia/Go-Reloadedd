@@ -1,0 +1,28 @@
+TASK-04: Processing strategy (Pipeline vs FSM) mapped to tasks
+
+Goal:
+Map the architecture choice (Pipeline) into concrete components/modules and responsibilities, 
+defining what each component does and what it will be tested with.
+
+Inputs:
+- Decision to use a pipeline architecture
+- Plan for the components involved in the pipeline
+
+Outputs:
+- A clear list of components/modules in the processing pipeline
+- Descriptions of each module's responsibility
+
+Acceptance Criteria:
+- The list of components includes clear responsibilities for each step (e.g., tokenization, case transformations, punctuation formatting).
+- Each module has associated tests to ensure correctness.
+
+Tests:
+1)
+Input: "1E (hex) files"
+Expected Output: "30 files"
+Explanation: The pipeline should process the hex conversion in a separate module.
+
+2)
+Input: "hello world (up, 2)"
+Expected Output: "HELLO WORLD"
+Explanation: The pipeline should correctly handle the case conversion module.

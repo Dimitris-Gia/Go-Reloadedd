@@ -1,0 +1,25 @@
+TASK-08: a → an Rule
+
+Goal:
+Implement the rule to replace "a" with "an" when the next word starts with a vowel or "h", as per the PRD.
+
+Inputs:
+- Tokenized text with the word "a" followed by a word starting with a vowel or "h"
+
+Outputs:
+- Tokenized text with "a" replaced by "an" in the appropriate places
+
+Acceptance Criteria:
+- "a" is replaced by "an" when the next word starts with a vowel or "h".
+- The rest of the text remains unchanged.
+
+Tests:
+1)
+Input: "a apple"
+Expected Output: "an apple"
+Rule: Apply the "a → an" rule before a vowel.
+
+2)
+Input: "a honest mistake"
+Expected Output: "an honest mistake"
+Rule: Apply the "a → an" rule before "h".

@@ -1,0 +1,32 @@
+TASK-03: Tokenization/parsing plan
+
+Goal:
+Decide how the text will be represented as tokens (words, punctuation, markers like (up, 2), quotes, newlines). This task defines the basic structure of the text parsing system.
+
+Inputs:
+- Raw input text with markers and punctuation
+- Decision on tokenizing approach
+
+Outputs:
+- A written plan for tokenizing the text, including how to handle each type of token (words, markers, punctuation, quotes)
+- At least 3 worked examples showing "raw input -> tokens -> intended output"
+
+Acceptance Criteria:
+- The plan covers all edge cases, including punctuation and markers.
+- At least 3 examples of tokenization are included with clear explanations.
+
+Tests:
+1)
+Input: "1E (hex) files"
+Expected Output: ["1E", "(hex)", "files"]
+Explanation: Tokenization separates words and markers.
+
+2)
+Input: "hello world (up, 2)"
+Expected Output: ["hello", "world", "(up," "2)"]
+Explanation: Markers will be handled later
+
+3)
+Input: "let's go! (bin) 101"
+Expected Output: ["let's", "go!", "(bin)", "101"]
+Explanation: Punctuation is handled separately from words and markers.

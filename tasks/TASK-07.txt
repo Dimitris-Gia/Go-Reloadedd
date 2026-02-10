@@ -1,0 +1,27 @@
+TASK-07: Punctuation Formatting
+
+Goal:
+Implement punctuation formatting according to the rules in the PRD, 
+ensuring punctuation marks like ., ,, !, ?, :, and ; are attached to the previous word with a space after them, unless they are grouped.
+
+Inputs:
+- Tokenized text with punctuation marks
+
+Outputs:
+- Tokenized text with punctuation properly formatted according to the rules
+
+Acceptance Criteria:
+- Punctuation is attached to the previous word without a space before it.
+- There is one space after punctuation unless it is at the end of the sentence.
+- Punctuation groups like "..." and "!?" stay grouped without spaces inside them.
+
+Tests:
+1)
+Input: "Let's go for a walk ! ok ?"
+Expected Output: "Let's go for a walk! ok?"
+Rule: Apply punctuation formatting.
+
+2)
+Input: "I was thinking ... You were right"
+Expected Output: "I was thinking... You were right"
+Rule: Grouped punctuation remains unchanged.
